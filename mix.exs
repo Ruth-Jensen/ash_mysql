@@ -89,7 +89,6 @@ defmodule AshMysql.MixProject do
         "documentation/topics/development/testing.md",
         "documentation/topics/advanced/expressions.md",
         "documentation/topics/advanced/manual-relationships.md",
-        "documentation/dsls/DSL-AshMysql.DataLayer.md",
         {"documentation/dsls/DSL-AshMysql.DataLayer.md",
          search_data: Spark.Docs.search_data_for(AshMysql.DataLayer)},
         "CHANGELOG.md"
